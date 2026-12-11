@@ -1,0 +1,77 @@
+{
+    "model": "TF-IDF + Logistic Regression",
+    "seed": 42,
+    "training_records": 19419,
+    "validation_records": 2427,
+    "testing_records": 2428,
+    "vocabulary_size": 4962,
+    "tfidf_parameters": {
+        "ngram_range": [
+            1,
+            2
+        ],
+        "max_features": 30000,
+        "min_df": 2,
+        "sublinear_tf": true
+    },
+    "category": {
+        "best_C": 10.0,
+        "tuning_and_training_seconds": 1.0198146249167621,
+        "tuning_results": [
+            {
+                "C": 0.1,
+                "validation_macro_f1": 0.9932840717884126
+            },
+            {
+                "C": 1.0,
+                "validation_macro_f1": 0.9964795011813266
+            },
+            {
+                "C": 10.0,
+                "validation_macro_f1": 0.9982591984743462
+            }
+        ],
+        "validation": {
+            "accuracy": 0.9979398434281005,
+            "macro_precision": 0.9987336078371257,
+            "macro_recall": 0.9977932870549981,
+            "macro_f1": 0.9982591984743462
+        },
+        "test": {
+            "accuracy": 0.9979406919275123,
+            "macro_precision": 0.9985820895522388,
+            "macro_recall": 0.9982848615558896,
+            "macro_f1": 0.9984327974392998
+        }
+    },
+    "intent": {
+        "best_C": 10.0,
+        "tuning_and_training_seconds": 1.8265995420515537,
+        "tuning_results": [
+            {
+                "C": 0.1,
+                "validation_macro_f1": 0.9762183129447237
+            },
+            {
+                "C": 1.0,
+                "validation_macro_f1": 0.989141690606794
+            },
+            {
+                "C": 10.0,
+                "validation_macro_f1": 0.9925959555930535
+            }
+        ],
+        "validation": {
+            "accuracy": 0.9938195302843016,
+            "macro_precision": 0.9933357094543778,
+            "macro_recall": 0.9920230122238789,
+            "macro_f1": 0.9925959555930535
+        },
+        "test": {
+            "accuracy": 0.9938220757825371,
+            "macro_precision": 0.9939920205040482,
+            "macro_recall": 0.9925929420930767,
+            "macro_f1": 0.9932314194416918
+        }
+    }
+}
