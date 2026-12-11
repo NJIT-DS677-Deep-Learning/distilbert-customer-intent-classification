@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-# distilbert-customer-intent-classification
-multi-task customer category and intent classification using DistilBERT
-=======
-
 # Customer Intent Classification Using DistilBERT
 
 ## Claim Statement
@@ -115,4 +110,3 @@ will be available in the experiments/wulver/ directory.
 ## Project Status
 
 Milestone 2: Phase 1
->>>>>>> 1789d61 (Initialize dual-head DistilBERT project structure and claim)

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -222,7 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-=======
 # Python
 __pycache__/
 *.pyc
@@ -261,4 +259,11 @@ runs/
 
 # Hugging Face
 .huggingface/
->>>>>>> 1789d61 (Initialize dual-head DistilBERT project structure and claim)
+
+
+*.ckpt
+
+# Preserve Wulver experiment logs
+!experiments/wulver/**/*.log
+!experiments/wulver/**/*.out
+!experiments/wulver/**/*.err
