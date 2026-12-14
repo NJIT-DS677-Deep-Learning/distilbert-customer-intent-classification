@@ -1,0 +1,41 @@
+sample_id,original_instruction,perturbed_instruction,intent,distilbert_original_intent,distilbert_perturbed_intent,review_status
+P003,I need assistance with canceling purchase {{Order Number}},Could someone walk me through calling off purchase {{Order Number}}?,cancel_order,cancel_order,track_order,pending
+P004,I need assistance with cancelling order {{Order Number}},Please guide me through withdrawing order {{Order Number}}.,cancel_order,cancel_order,change_order,pending
+P005,I want assistance to cancel purchase {{Order Number}},Can you help me call off purchase {{Order Number}}?,cancel_order,cancel_order,track_order,pending
+P006,cance order {{Order Number}},Call off order {{Order Number}}.,cancel_order,change_order,change_order,pending
+P009,want help to cancel purchase {{Order Number}},Please help me withdraw purchase {{Order Number}}.,cancel_order,cancel_order,change_order,pending
+P010,where can i cancel purchase {{Order Number}},Where do I go to call off purchase {{Order Number}}?,cancel_order,cancel_order,track_order,pending
+P019,i nmeed assistance removing some products,Please help me take some products out.,change_order,change_order,place_order,pending
+P023,I want assistance updating the shipping address,Please help me change where my shipment is sent.,change_shipping_address,change_shipping_address,delivery_options,pending
+P027,there is a problem trying to modify the delivery address,I'm running into trouble changing where the parcel should go.,change_shipping_address,change_shipping_address,delivery_options,pending
+P030,where can i find information about a delivery address change,Where are the instructions for changing where a package is sent?,change_shipping_address,change_shipping_address,delivery_options,pending
+P034,"I want to check the termination charge, help me",Please show me how much I would be charged for terminating.,check_cancellation_fee,check_cancellation_fee,check_refund_policy,pending
+P035,cancellation penalty,Cost of backing out.,check_cancellation_fee,check_cancellation_fee,registration_problems,pending
+P038,what do I need to do to see the early exit penalty?,How can I find out what leaving ahead of schedule would cost?,check_cancellation_fee,check_cancellation_fee,delivery_period,pending
+P043,I need to see my goddamn invoices from last year,I need to view those damn billing statements from last year.,check_invoice,check_invoice,check_cancellation_fee,pending
+P050,show me bill #00108,Display billing statement #00108.,check_invoice,check_invoice,get_invoice,pending
+P053,I want help seeing your available payment options,Could you show me the available ways to settle a purchase?,check_payment_methods,check_payment_methods,complaint,pending
+P061,"I have got to see your money back policy, help me",Please show me the rules for getting my money returned.,check_refund_policy,check_refund_policy,get_refund,pending
+P062,I want help seeing in which situations can I request refunds,Could you explain when I qualify for my money back?,check_refund_policy,check_refund_policy,get_refund,pending
+P063,I want help to see in what situations can I ask for refunds,I'd like to know under what conditions I can get my money returned.,check_refund_policy,check_refund_policy,get_refund,pending
+P064,assistance to check in what cases can I ask to be refunded,Please help me find the conditions for reimbursement.,check_refund_policy,check_refund_policy,track_refund,pending
+P065,can i see in what situations can i ask for reimbursements,Can I find out when I'm eligible to have my money returned?,check_refund_policy,check_refund_policy,get_refund,pending
+P071,I am trying to lodge a customer reclamation,I'm trying to formally express my dissatisfaction as a customer.,complaint,complaint,review,pending
+P077,can you help me making a complaint?,Could you help me formally report my dissatisfaction?,complaint,complaint,payment_issue,pending
+P121,I am calling to check what bloody shipping methods I have,I'm calling to find out what damn ways you can send my package.,delivery_options,delivery_options,review,pending
+P123,I don't know what I need to do to see the shipment options,How can I find out which ways you send parcels?,delivery_options,delivery_options,review,pending
+P124,"I want to see the methods for delivery, can you help me?",Could you tell me the different ways you can get goods to me?,delivery_options,delivery_options,place_order,pending
+P129,what do I have to do to see the delivery options?,How can I find out the different ways you bring goods to customers?,delivery_options,delivery_options,contact_customer_service,pending
+P130,what do I need to do to see what delivery options you offer?,How do I find out which ways you can send goods to me?,delivery_options,delivery_options,review,pending
+P131,I need help to check when my purchase is going to arive,Could you tell me when I should expect to receive my purchase?,delivery_period,delivery_period,place_order,pending
+P133,"I want to see when will my item arrive, how do I do it?",How can I find out the expected arrival date of my item?,delivery_period,delivery_period,track_order,pending
+P139,is it possible to check when my purchase is going to arrive?,Can I find out the expected arrival date of my purchase?,delivery_period,delivery_period,track_order,pending
+P153,can uhelp me getting the bill from four last years,Could you help me obtain the billing document covering the past four years?,get_invoice,get_invoice,check_cancellation_fee,pending
+P223,"I have got to leave feedback, could I get some help?",Could you help me share my experience?,review,review,contact_customer_service,pending
+P231,I don't know what I have to do to set up my shipping address,How do I register the destination for my packages?,set_up_shipping_address,set_up_shipping_address,track_order,pending
+P237,i want assistance to submit a shipping address,Please help me provide the destination for my packages.,set_up_shipping_address,set_up_shipping_address,delivery_options,pending
+P239,what do I have to do to submit thw delivery address?,How do I provide the destination for my deliveries?,set_up_shipping_address,set_up_shipping_address,delivery_options,pending
+P240,where can I submit a shipping address?,Where can I provide the destination for my packages?,set_up_shipping_address,set_up_shipping_address,delivery_options,pending
+P251,I am trying to check purchase {{Order Number}} current status,I'd like an update on the progress of purchase {{Order Number}}.,track_order,track_order,change_order,pending
+P258,i want assistance to see the status of purchase {{Order Number}},Could you give me an update on purchase {{Order Number}}?,track_order,track_order,change_order,pending
+P268,could i know if there are any news on the refund,Has there been any progress on getting my money back?,track_refund,track_refund,get_refund,pending

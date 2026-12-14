@@ -1,271 +1,271 @@
 sample_id,original_instruction,perturbed_instruction,category,intent,category_label,intent_label,review_status
-P001,"I do not want this item, cancel order {{Order Number}}",,ORDER,cancel_order,6,0,pending
-P002,"I doln't want order {{Order Number}}, can you cancel it?",,ORDER,cancel_order,6,0,pending
-P003,I need assistance with canceling purchase {{Order Number}},,ORDER,cancel_order,6,0,pending
-P004,I need assistance with cancelling order {{Order Number}},,ORDER,cancel_order,6,0,pending
-P005,I want assistance to cancel purchase {{Order Number}},,ORDER,cancel_order,6,0,pending
-P006,cance order {{Order Number}},,ORDER,cancel_order,6,0,pending
-P007,i do not know how i could casncel order {{Order Number}},,ORDER,cancel_order,6,0,pending
-P008,problems with cnceling purchase {{Order Number}},,ORDER,cancel_order,6,0,pending
-P009,want help to cancel purchase {{Order Number}},,ORDER,cancel_order,6,0,pending
-P010,where can i cancel purchase {{Order Number}},,ORDER,cancel_order,6,0,pending
-P011,I have missed some goddamn articles in purchase {{Order Number}},,ORDER,change_order,6,1,pending
-P012,I'm trying to swap a product of order {{Order Number}},,ORDER,change_order,6,1,pending
-P013,canm you help me to update purchase {{Order Number}}?,,ORDER,change_order,6,1,pending
-P014,help deleting some items from order {{Order Number}},,ORDER,change_order,6,1,pending
-P015,how can i add some bloody products to order {{Order Number}},,ORDER,change_order,6,1,pending
-P016,i cannot add some items to purchase {{Order Number}},,ORDER,change_order,6,1,pending
-P017,i cant change an item of purchase {{Order Number}},,ORDER,change_order,6,1,pending
-P018,i need help changing some articles of order {{Order Number}},,ORDER,change_order,6,1,pending
-P019,i nmeed assistance removing some products,,ORDER,change_order,6,1,pending
-P020,wanna change a product of order {{Order Number}},,ORDER,change_order,6,1,pending
-P021,"I chose a wrong address by mistake, I want to modify it",,SHIPPING,change_shipping_address,9,2,pending
-P022,I need assistance editing the address,,SHIPPING,change_shipping_address,9,2,pending
-P023,I want assistance updating the shipping address,,SHIPPING,change_shipping_address,9,2,pending
-P024,i nedd supports editing my address,,SHIPPING,change_shipping_address,9,2,pending
-P025,i need help to update my address,,SHIPPING,change_shipping_address,9,2,pending
-P026,supports trying to update my address,,SHIPPING,change_shipping_address,9,2,pending
-P027,there is a problem trying to modify the delivery address,,SHIPPING,change_shipping_address,9,2,pending
-P028,there is an error trying to change my address,,SHIPPING,change_shipping_address,9,2,pending
-P029,want assistance to update my shipping address,,SHIPPING,change_shipping_address,9,2,pending
-P030,where can i find information about a delivery address change,,SHIPPING,change_shipping_address,9,2,pending
-P031,I do not know how to see the termination fee,,CANCEL,check_cancellation_fee,1,3,pending
-P032,I do not know what to do to check the bloody withdrawal fee,,CANCEL,check_cancellation_fee,1,3,pending
-P033,I need help checking the early exit charge,,CANCEL,check_cancellation_fee,1,3,pending
-P034,"I want to check the termination charge, help me",,CANCEL,check_cancellation_fee,1,3,pending
-P035,cancellation penalty,,CANCEL,check_cancellation_fee,1,3,pending
-P036,how to see the termination penalty,,CANCEL,check_cancellation_fee,1,3,pending
-P037,i dont know what i need to do to see the withdrawal fee,,CANCEL,check_cancellation_fee,1,3,pending
-P038,what do I need to do to see the early exit penalty?,,CANCEL,check_cancellation_fee,1,3,pending
-P039,where do i check the cancellation penalty,,CANCEL,check_cancellation_fee,1,3,pending
-P040,where to check te termination charges,,CANCEL,check_cancellation_fee,1,3,pending
-P041,I don't know what to do ti see my invoice from {{Person Name}},,INVOICE,check_invoice,5,4,pending
-P042,I have got to take a quick look at my invoice #37777,,INVOICE,check_invoice,5,4,pending
-P043,I need to see my goddamn invoices from last year,,INVOICE,check_invoice,5,4,pending
-P044,I want assistance to check the bill #85632,,INVOICE,check_invoice,5,4,pending
-P045,assistance to give a quick look at the bill #12588,,INVOICE,check_invoice,5,4,pending
-P046,could uhelp me seeing my invoices from {{Person Name}},,INVOICE,check_invoice,5,4,pending
-P047,could you help me find the bill #00108?,,INVOICE,check_invoice,5,4,pending
-P048,i dont know how i can take a quick look at the bill #37777,,INVOICE,check_invoice,5,4,pending
-P049,i dont know what i hve to do to see my bills from {{Person Name}},,INVOICE,check_invoice,5,4,pending
-P050,show me bill #00108,,INVOICE,check_invoice,5,4,pending
-P051,I do not know how to check your payment methods,,PAYMENT,check_payment_methods,7,5,pending
-P052,I don't know how I can see your payment methods,,PAYMENT,check_payment_methods,7,5,pending
-P053,I want help seeing your available payment options,,PAYMENT,check_payment_methods,7,5,pending
-P054,"I want to see the payment methods, help me",,PAYMENT,check_payment_methods,7,5,pending
-P055,can you show me what payment methods are allowed ?,,PAYMENT,check_payment_methods,7,5,pending
-P056,help me check ur allowed payment modalities,,PAYMENT,check_payment_methods,7,5,pending
-P057,how to list ur allowed payment modalities,,PAYMENT,check_payment_methods,7,5,pending
-P058,is it possible to list the available payment modalities ?,,PAYMENT,check_payment_methods,7,5,pending
-P059,listing available payment modalities,,PAYMENT,check_payment_methods,7,5,pending
-P060,where could I see what payment options you accept?,,PAYMENT,check_payment_methods,7,5,pending
-P061,"I have got to see your money back policy, help me",,REFUND,check_refund_policy,8,6,pending
-P062,I want help seeing in which situations can I request refunds,,REFUND,check_refund_policy,8,6,pending
-P063,I want help to see in what situations can I ask for refunds,,REFUND,check_refund_policy,8,6,pending
-P064,assistance to check in what cases can I ask to be refunded,,REFUND,check_refund_policy,8,6,pending
-P065,can i see in what situations can i ask for reimbursements,,REFUND,check_refund_policy,8,6,pending
-P066,check under what circumstances can I ask for my money back,,REFUND,check_refund_policy,8,6,pending
-P067,help checking in which cases can I ask for reimbursements,,REFUND,check_refund_policy,8,6,pending
-P068,help me seeing in what cases can I ask for refunds,,REFUND,check_refund_policy,8,6,pending
-P069,help me to check ur money back guarantee,,REFUND,check_refund_policy,8,6,pending
-P070,help seeing in which situations can I request my money back,,REFUND,check_refund_policy,8,6,pending
-P071,I am trying to lodge a customer reclamation,,FEEDBACK,complaint,4,7,pending
-P072,I call to lodge a customer complaint against your company,,FEEDBACK,complaint,4,7,pending
-P073,I don't know what I need to do to make a customer complaint,,FEEDBACK,complaint,4,7,pending
-P074,"I have got to file a customer reclamation, how do I do it?",,FEEDBACK,complaint,4,7,pending
-P075,I'm calling to lodge a claim against ur organization,,FEEDBACK,complaint,4,7,pending
-P076,I'm calling to lodge a compaint,,FEEDBACK,complaint,4,7,pending
-P077,can you help me making a complaint?,,FEEDBACK,complaint,4,7,pending
-P078,file reclamation,,FEEDBACK,complaint,4,7,pending
-P079,help me file a customer complaint,,FEEDBACK,complaint,4,7,pending
-P080,help me make a complaint against ur business,,FEEDBACK,complaint,4,7,pending
-P081,"I need to talk to customer support, how can I do it?",,CONTACT,contact_customer_service,2,8,pending
-P082,I want help to talk with customer support,,CONTACT,contact_customer_service,2,8,pending
-P083,can I talk to customer uspport?,,CONTACT,contact_customer_service,2,8,pending
-P084,check what hours I can reach customer support,,CONTACT,contact_customer_service,2,8,pending
-P085,help me checking what hours customer support available is,,CONTACT,contact_customer_service,2,8,pending
-P086,help me seeing what hours customer assistance available is,,CONTACT,contact_customer_service,2,8,pending
-P087,how do I check what hours I can ocntact customer service?,,CONTACT,contact_customer_service,2,8,pending
-P088,i have got to see at what time customer support available is,,CONTACT,contact_customer_service,2,8,pending
-P089,see at what time i can call customer support,,CONTACT,contact_customer_service,2,8,pending
-P090,what fucking hours can I call customer support?,,CONTACT,contact_customer_service,2,8,pending
-P091,"I don't want a chatbot, direct to me a bloody agent",,CONTACT,contact_human_agent,2,9,pending
-P092,"I have to talk to an assistant, help me",,CONTACT,contact_human_agent,2,9,pending
-P093,I need assistance to speak with an agent,,CONTACT,contact_human_agent,2,9,pending
-P094,I need help to talk to a person,,CONTACT,contact_human_agent,2,9,pending
-P095,I need to speak with someone,,CONTACT,contact_human_agent,2,9,pending
-P096,help me contacting a fucking human agent,,CONTACT,contact_human_agent,2,9,pending
-P097,how do I talk to an operator?,,CONTACT,contact_human_agent,2,9,pending
-P098,how to talk to an assistant?,,CONTACT,contact_human_agent,2,9,pending
-P099,is it possible to chat with someone,,CONTACT,contact_human_agent,2,9,pending
-P100,"you are not helpful at all, help me to chat with somebody",,CONTACT,contact_human_agent,2,9,pending
-P101,I need assistance to create a {{Account Category}} account,,ACCOUNT,create_account,0,10,pending
-P102,I want to know more about opening a {{Account Type}} account,,ACCOUNT,create_account,0,10,pending
-P103,I want to open a standard account,,ACCOUNT,create_account,0,10,pending
-P104,another standard accounmt for father,,ACCOUNT,create_account,0,10,pending
-P105,can you give me information about opening {{Account Type}} accounts?,,ACCOUNT,create_account,0,10,pending
-P106,how do i open a {{Account Category}} account for my daughter,,ACCOUNT,create_account,0,10,pending
-P107,i have a problem with opening a {{Account Type}} account,,ACCOUNT,create_account,0,10,pending
-P108,is it possible to crewate a gold account,,ACCOUNT,create_account,0,10,pending
-P109,where to create a freemium account?,,ACCOUNT,create_account,0,10,pending
-P110,where to open a {{Account Category}} account?,,ACCOUNT,create_account,0,10,pending
-P111,I do not know what I need to do to cancel my premium account,,ACCOUNT,delete_account,0,11,pending
-P112,I don't know what I need to do to close the {{Account Type}} account,,ACCOUNT,delete_account,0,11,pending
-P113,"I don't need my standard account, help cancelling it",,ACCOUNT,delete_account,0,11,pending
-P114,can I remove a platinum account?,,ACCOUNT,delete_account,0,11,pending
-P115,have a problem with a standard account cancellation,,ACCOUNT,delete_account,0,11,pending
-P116,i have a problem with the removal of my {{Account Type}} account,,ACCOUNT,delete_account,0,11,pending
-P117,i have a question about the termination of a standard acount,,ACCOUNT,delete_account,0,11,pending
-P118,i want assistance cancelling an {{Account Category}} account,,ACCOUNT,delete_account,0,11,pending
-P119,problem with standard account removals,,ACCOUNT,delete_account,0,11,pending
-P120,problems with the deletion of my {{Account Type}} accoun,,ACCOUNT,delete_account,0,11,pending
-P121,I am calling to check what bloody shipping methods I have,,DELIVERY,delivery_options,3,12,pending
-P122,I am trying to check what shipping methods are available,,DELIVERY,delivery_options,3,12,pending
-P123,I don't know what I need to do to see the shipment options,,DELIVERY,delivery_options,3,12,pending
-P124,"I want to see the methods for delivery, can you help me?",,DELIVERY,delivery_options,3,12,pending
-P125,I'm trying to check what options for delivery are there,,DELIVERY,delivery_options,3,12,pending
-P126,can i place an order frim {{Delivery Country}},,DELIVERY,delivery_options,3,12,pending
-P127,can you help me checking what shipping options I have?,,DELIVERY,delivery_options,3,12,pending
-P128,i have got to see the shipping options help me,,DELIVERY,delivery_options,3,12,pending
-P129,what do I have to do to see the delivery options?,,DELIVERY,delivery_options,3,12,pending
-P130,what do I need to do to see what delivery options you offer?,,DELIVERY,delivery_options,3,12,pending
-P131,I need help to check when my purchase is going to arive,,DELIVERY,delivery_period,3,13,pending
-P132,"I want to see when my shipment is going to arrive, help me",,DELIVERY,delivery_period,3,13,pending
-P133,"I want to see when will my item arrive, how do I do it?",,DELIVERY,delivery_period,3,13,pending
-P134,can you help me to check how soon can I expect the parcel?,,DELIVERY,delivery_period,3,13,pending
-P135,help me checking how soon can I expect my order,,DELIVERY,delivery_period,3,13,pending
-P136,help me to see how long it takes for the article to arrive,,DELIVERY,delivery_period,3,13,pending
-P137,how do i see how long it takes for my delivery to arrive,,DELIVERY,delivery_period,3,13,pending
-P138,i need help to check how long it takes for my item to arrive,,DELIVERY,delivery_period,3,13,pending
-P139,is it possible to check when my purchase is going to arrive?,,DELIVERY,delivery_period,3,13,pending
-P140,where to check how long it takes for my shipment to arrive?,,DELIVERY,delivery_period,3,13,pending
-P141,I don't know how to correct the data included on my account,,ACCOUNT,edit_account,0,14,pending
-P142,"I have to edit some of the details on my profile, help me",,ACCOUNT,edit_account,0,14,pending
-P143,correct details on freemium account,,ACCOUNT,edit_account,0,14,pending
-P144,correct information on {{Account Type}} account,,ACCOUNT,edit_account,0,14,pending
-P145,edit details oon {{Account Category}} account,,ACCOUNT,edit_account,0,14,pending
-P146,editing info on standard account,,ACCOUNT,edit_account,0,14,pending
-P147,modify data on premium account,,ACCOUNT,edit_account,0,14,pending
-P148,update pro account,,ACCOUNT,edit_account,0,14,pending
-P149,wanna modify the fucking personal info could uhelp me,,ACCOUNT,edit_account,0,14,pending
-P150,want help editing my bloody personal data,,ACCOUNT,edit_account,0,14,pending
-P151,I call to get my bill #37777,,INVOICE,get_invoice,5,15,pending
-P152,I don't know wat I have to do to download my bill #00108,,INVOICE,get_invoice,5,15,pending
-P153,can uhelp me getting the bill from four last years,,INVOICE,get_invoice,5,15,pending
-P154,can you send me my bills from {{Person Name}}?,,INVOICE,get_invoice,5,15,pending
-P155,get bill from {{Person Name}},,INVOICE,get_invoice,5,15,pending
-P156,get invoice #12588,,INVOICE,get_invoice,5,15,pending
-P157,how can I get the bills from {{Person Name}}?,,INVOICE,get_invoice,5,15,pending
-P158,i dont know what i need to do to get the bill #00108,,INVOICE,get_invoice,5,15,pending
-P159,wanna get my bill{{Invoice Number}} can uhelp me,,INVOICE,get_invoice,5,15,pending
-P160,where can i get the invoices from {{Person Name}},,INVOICE,get_invoice,5,15,pending
-P161,I am trying to receive a compensation,,REFUND,get_refund,8,16,pending
-P162,I need assistance asking for compensations of money,,REFUND,get_refund,8,16,pending
-P163,i dont know what i have to do to receive a compensation,,REFUND,get_refund,8,16,pending
-P164,i need help to ask for a refund of my money,,REFUND,get_refund,8,16,pending
-P165,i want assistance obtaining a compensation of money,,REFUND,get_refund,8,16,pending
-P166,i want assistance requesting a compnesation of my money,,REFUND,get_refund,8,16,pending
-P167,is it possible to ask for a refund of my money?,,REFUND,get_refund,8,16,pending
-P168,is it possible to obtain a restitution of money,,REFUND,get_refund,8,16,pending
-P169,where do I demand a rebate ofb money?,,REFUND,get_refund,8,16,pending
-P170,would it be possible to get a refund?,,REFUND,get_refund,8,16,pending
-P171,I have to unsubscribe from your newsletter,,SUBSCRIPTION,newsletter_subscription,10,17,pending
-P172,I need assistance to subscribe to your company newsletter,,SUBSCRIPTION,newsletter_subscription,10,17,pending
-P173,I need information about subscribing to your newsletter,,SUBSCRIPTION,newsletter_subscription,10,17,pending
-P174,can you help md unsubscribing to your company newsletter?,,SUBSCRIPTION,newsletter_subscription,10,17,pending
-P175,help me receive your corporate newsletter,,SUBSCRIPTION,newsletter_subscription,10,17,pending
-P176,help me signing up to the newsletter,,SUBSCRIPTION,newsletter_subscription,10,17,pending
-P177,how can I receive your newsletter?,,SUBSCRIPTION,newsletter_subscription,10,17,pending
-P178,wanna know about cancelling the newsletter subscription,,SUBSCRIPTION,newsletter_subscription,10,17,pending
-P179,were to sign up to the newsletter?,,SUBSCRIPTION,newsletter_subscription,10,17,pending
-P180,where could i cancel mycorporate newsletter subscription,,SUBSCRIPTION,newsletter_subscription,10,17,pending
-P181,I am trying to inform of issues with payment,,PAYMENT,payment_issue,7,18,pending
-P182,I have got to inform of fucking problems with payments,,PAYMENT,payment_issue,7,18,pending
-P183,I want to inform of problems with payment,,PAYMENT,payment_issue,7,18,pending
-P184,assistance informing of errors with payment,,PAYMENT,payment_issue,7,18,pending
-P185,how do i inform of payment provlems,,PAYMENT,payment_issue,7,18,pending
-P186,i dont know how to inform of paymentissues,,PAYMENT,payment_issue,7,18,pending
-P187,need help solving an error wity online payments,,PAYMENT,payment_issue,7,18,pending
-P188,notify of troubles with payment,,PAYMENT,payment_issue,7,18,pending
-P189,solve payment error,,PAYMENT,payment_issue,7,18,pending
-P190,where do i notify of a problem with online payments,,PAYMENT,payment_issue,7,18,pending
-P191,I don't know how I could order something,,ORDER,place_order,6,19,pending
-P192,I need help ordering several of your item,,ORDER,place_order,6,19,pending
-P193,adsistance earning several of your product,,ORDER,place_order,6,19,pending
-P194,help me to do a purchase,,ORDER,place_order,6,19,pending
-P195,help to buy an few of your product,,ORDER,place_order,6,19,pending
-P196,how to shop some items?,,ORDER,place_order,6,19,pending
-P197,i do not know what i have to do to earn some items,,ORDER,place_order,6,19,pending
-P198,i have got to buy some items how can i do it,,ORDER,place_order,6,19,pending
-P199,is it possible to acquire several of ur article,,ORDER,place_order,6,19,pending
-P200,what do I have to do to shop several of your item?,,ORDER,place_order,6,19,pending
-P201,I can't reset my account access key,,ACCOUNT,recover_password,0,20,pending
-P202,I need assistance restoring my user account password,,ACCOUNT,recover_password,0,20,pending
-P203,could I retrieve the password of my user account?,,ACCOUNT,recover_password,0,20,pending
-P204,help me to restore the access key of my user profile,,ACCOUNT,recover_password,0,20,pending
-P205,how acn i get information about forgotten access keys,,ACCOUNT,recover_password,0,20,pending
-P206,how to retrieve my password?,,ACCOUNT,recover_password,0,20,pending
-P207,i cannot retrieve the passqord of my profile,,ACCOUNT,recover_password,0,20,pending
-P208,i have problesm with my forgotten pwd,,ACCOUNT,recover_password,0,20,pending
-P209,i try to recover my account pass,,ACCOUNT,recover_password,0,20,pending
-P210,where do I retrieve the access key of my user?,,ACCOUNT,recover_password,0,20,pending
-P211,I can't notify of problems with a registration,,ACCOUNT,registration_problems,0,21,pending
-P212,"I can't open a user , want help reporting a signup problem",,ACCOUNT,registration_problems,0,21,pending
-P213,"I cannot create a user, help informing of a signup problem",,ACCOUNT,registration_problems,0,21,pending
-P214,"I cannot register, how do I notify of signup errors?",,ACCOUNT,registration_problems,0,21,pending
-P215,I do not know how I can inform of problems with signuo,,ACCOUNT,registration_problems,0,21,pending
-P216,I have a question about opening user profiles,,ACCOUNT,registration_problems,0,21,pending
-P217,assistance informing of an issue with registrations,,ACCOUNT,registration_problems,0,21,pending
-P218,i cant report a problem with registrations,,ACCOUNT,registration_problems,0,21,pending
-P219,need assistance to notify of an issue with sign-up,,ACCOUNT,registration_problems,0,21,pending
-P220,wanna inform of a damn signup problem could uhelp me,,ACCOUNT,registration_problems,0,21,pending
-P221,I do not know how I can write an opinion about a product,,FEEDBACK,review,4,22,pending
-P222,I do not know how to send feedback about your services,,FEEDBACK,review,4,22,pending
-P223,"I have got to leave feedback, could I get some help?",,FEEDBACK,review,4,22,pending
-P224,"I have to leave a comment for a product, I need assistance",,FEEDBACK,review,4,22,pending
-P225,"I need to leave a review about a product, how to do it?",,FEEDBACK,review,4,22,pending
-P226,i have to write a comment for a service how can i do it,,FEEDBACK,review,4,22,pending
-P227,i need assistance leaving a review about ur company,,FEEDBACK,review,4,22,pending
-P228,is there an address to submit an opinion for a product?,,FEEDBACK,review,4,22,pending
-P229,need to leave a fucking review for ur products,,FEEDBACK,review,4,22,pending
-P230,where can i submit fedback for ur products,,FEEDBACK,review,4,22,pending
-P231,I don't know what I have to do to set up my shipping address,,SHIPPING,set_up_shipping_address,9,23,pending
-P232,I have a problem setting up the new delivery address,,SHIPPING,set_up_shipping_address,9,23,pending
-P233,"I have got to enter a new shipping address, help me",,SHIPPING,set_up_shipping_address,9,23,pending
-P234,I need to set up a secondary shipping address,,SHIPPING,set_up_shipping_address,9,23,pending
-P235,I want assistnace setting up a secondary shipping address,,SHIPPING,set_up_shipping_address,9,23,pending
-P236,could you help me enter the new shipping address?,,SHIPPING,set_up_shipping_address,9,23,pending
-P237,i want assistance to submit a shipping address,,SHIPPING,set_up_shipping_address,9,23,pending
-P238,want help to submit another shipping address,,SHIPPING,set_up_shipping_address,9,23,pending
-P239,what do I have to do to submit thw delivery address?,,SHIPPING,set_up_shipping_address,9,23,pending
-P240,where can I submit a shipping address?,,SHIPPING,set_up_shipping_address,9,23,pending
-P241,"I have got to switch to the standard account , help me",,ACCOUNT,switch_account,0,24,pending
-P242,I want assistance to change to the {{Account Category}} account,,ACCOUNT,switch_account,0,24,pending
-P243,assistance to change to the freemium account,,ACCOUNT,switch_account,0,24,pending
-P244,can ya help me to switch to the standard account,,ACCOUNT,switch_account,0,24,pending
-P245,help changing to the pro account,,ACCOUNT,switch_account,0,24,pending
-P246,how to change to the {{Account Category}} account,,ACCOUNT,switch_account,0,24,pending
-P247,need help using the freemium account,,ACCOUNT,switch_account,0,24,pending
-P248,switching to premium account,,ACCOUNT,switch_account,0,24,pending
-P249,wanna use theFreemium account i need help,,ACCOUNT,switch_account,0,24,pending
-P250,want assistance switching to the premium cacount,,ACCOUNT,switch_account,0,24,pending
-P251,I am trying to check purchase {{Order Number}} current status,,ORDER,track_order,6,25,pending
-P252,I don't know how I can locate purchase {{Order Number}},,ORDER,track_order,6,25,pending
-P253,assistance to check the current status of order {{Order Number}},,ORDER,track_order,6,25,pending
-P254,hlw do i check the ETA of purchase {{Order Number}},,ORDER,track_order,6,25,pending
-P255,how do i check the eta of purchase {{Order Number}},,ORDER,track_order,6,25,pending
-P256,i do not know how i cancheck the eta of purchase {{Order Number}},,ORDER,track_order,6,25,pending
-P257,i dont know how i could check purchase {{Order Number}} status,,ORDER,track_order,6,25,pending
-P258,i want assistance to see the status of purchase {{Order Number}},,ORDER,track_order,6,25,pending
-P259,show me the eta of the order {{Order Number}},,ORDER,track_order,6,25,pending
-P260,where to see the ETA of the purchase {{Order Number}}?,,ORDER,track_order,6,25,pending
-P261,I am trying to check my compensation current status,,REFUND,track_refund,8,26,pending
-P262,"I am waiting for a refund of {{Currency Symbol}}{{Refund Amount}}, was it processed",,REFUND,track_refund,8,26,pending
-P263,"I have to track my compensation, can you help me?",,REFUND,track_refund,8,26,pending
-P264,I need assistance seeing my reimbursement current status,,REFUND,track_refund,8,26,pending
-P265,I need to track my fucking compensation,,REFUND,track_refund,8,26,pending
-P266,I want help to see if there are any news on the compensation,,REFUND,track_refund,8,26,pending
-P267,assistance seeing if there are any news on my reimbursement,,REFUND,track_refund,8,26,pending
-P268,could i know if there are any news on the refund,,REFUND,track_refund,8,26,pending
-P269,how can i check the current status of my compensation,,REFUND,track_refund,8,26,pending
-P270,i expect a restitution of {{Currency Symbol}}{{Refund Amount}} has it been processed already,,REFUND,track_refund,8,26,pending
+P001,"I do not want this item, cancel order {{Order Number}}",Please call off order {{Order Number}}; I no longer want the item.,ORDER,cancel_order,6,0,pending
+P002,"I doln't want order {{Order Number}}, can you cancel it?",Could you stop order {{Order Number}}? I no longer want it.,ORDER,cancel_order,6,0,pending
+P003,I need assistance with canceling purchase {{Order Number}},Could someone walk me through calling off purchase {{Order Number}}?,ORDER,cancel_order,6,0,pending
+P004,I need assistance with cancelling order {{Order Number}},Please guide me through withdrawing order {{Order Number}}.,ORDER,cancel_order,6,0,pending
+P005,I want assistance to cancel purchase {{Order Number}},Can you help me call off purchase {{Order Number}}?,ORDER,cancel_order,6,0,pending
+P006,cance order {{Order Number}},Call off order {{Order Number}}.,ORDER,cancel_order,6,0,pending
+P007,i do not know how i could casncel order {{Order Number}},How do I stop order {{Order Number}} from going ahead?,ORDER,cancel_order,6,0,pending
+P008,problems with cnceling purchase {{Order Number}},I'm having trouble calling off purchase {{Order Number}}.,ORDER,cancel_order,6,0,pending
+P009,want help to cancel purchase {{Order Number}},Please help me withdraw purchase {{Order Number}}.,ORDER,cancel_order,6,0,pending
+P010,where can i cancel purchase {{Order Number}},Where do I go to call off purchase {{Order Number}}?,ORDER,cancel_order,6,0,pending
+P011,I have missed some goddamn articles in purchase {{Order Number}},"Damn, I left a few items out of purchase {{Order Number}}.",ORDER,change_order,6,1,pending
+P012,I'm trying to swap a product of order {{Order Number}},I'm looking to exchange one item within order {{Order Number}} for another.,ORDER,change_order,6,1,pending
+P013,canm you help me to update purchase {{Order Number}}?,Could you help me revise purchase {{Order Number}}?,ORDER,change_order,6,1,pending
+P014,help deleting some items from order {{Order Number}},Can you help me take a few products out of order {{Order Number}}?,ORDER,change_order,6,1,pending
+P015,how can i add some bloody products to order {{Order Number}},How the hell do I put more items into order {{Order Number}}?,ORDER,change_order,6,1,pending
+P016,i cannot add some items to purchase {{Order Number}},I can't put additional products into purchase {{Order Number}}.,ORDER,change_order,6,1,pending
+P017,i cant change an item of purchase {{Order Number}},I'm unable to swap an item in purchase {{Order Number}}.,ORDER,change_order,6,1,pending
+P018,i need help changing some articles of order {{Order Number}},Could you help me revise the items in order {{Order Number}}?,ORDER,change_order,6,1,pending
+P019,i nmeed assistance removing some products,Please help me take some products out.,ORDER,change_order,6,1,pending
+P020,wanna change a product of order {{Order Number}},I'd like to swap one item in order {{Order Number}}.,ORDER,change_order,6,1,pending
+P021,"I chose a wrong address by mistake, I want to modify it",I accidentally selected the wrong destination and need to correct it.,SHIPPING,change_shipping_address,9,2,pending
+P022,I need assistance editing the address,Could you help me revise the address?,SHIPPING,change_shipping_address,9,2,pending
+P023,I want assistance updating the shipping address,Please help me change where my shipment is sent.,SHIPPING,change_shipping_address,9,2,pending
+P024,i nedd supports editing my address,I could use some help correcting my address.,SHIPPING,change_shipping_address,9,2,pending
+P025,i need help to update my address,Can someone show me how to revise my address?,SHIPPING,change_shipping_address,9,2,pending
+P026,supports trying to update my address,I'm trying to revise my address and need some guidance.,SHIPPING,change_shipping_address,9,2,pending
+P027,there is a problem trying to modify the delivery address,I'm running into trouble changing where the parcel should go.,SHIPPING,change_shipping_address,9,2,pending
+P028,there is an error trying to change my address,An error occurs whenever I try to revise my address.,SHIPPING,change_shipping_address,9,2,pending
+P029,want assistance to update my shipping address,Could you help me change the destination for my package?,SHIPPING,change_shipping_address,9,2,pending
+P030,where can i find information about a delivery address change,Where are the instructions for changing where a package is sent?,SHIPPING,change_shipping_address,9,2,pending
+P031,I do not know how to see the termination fee,How can I find out what it costs to terminate the agreement?,CANCEL,check_cancellation_fee,1,3,pending
+P032,I do not know what to do to check the bloody withdrawal fee,How do I find out what that damn withdrawal charge is?,CANCEL,check_cancellation_fee,1,3,pending
+P033,I need help checking the early exit charge,Could you help me find out the cost of leaving early?,CANCEL,check_cancellation_fee,1,3,pending
+P034,"I want to check the termination charge, help me",Please show me how much I would be charged for terminating.,CANCEL,check_cancellation_fee,1,3,pending
+P035,cancellation penalty,Cost of backing out.,CANCEL,check_cancellation_fee,1,3,pending
+P036,how to see the termination penalty,How do I find out the penalty for ending the agreement?,CANCEL,check_cancellation_fee,1,3,pending
+P037,i dont know what i need to do to see the withdrawal fee,I'm unsure how to find the charge for withdrawing.,CANCEL,check_cancellation_fee,1,3,pending
+P038,what do I need to do to see the early exit penalty?,How can I find out what leaving ahead of schedule would cost?,CANCEL,check_cancellation_fee,1,3,pending
+P039,where do i check the cancellation penalty,Where is the charge for calling things off listed?,CANCEL,check_cancellation_fee,1,3,pending
+P040,where to check te termination charges,Where can I look up the costs of ending the agreement?,CANCEL,check_cancellation_fee,1,3,pending
+P041,I don't know what to do ti see my invoice from {{Person Name}},How do I view the billing document from {{Person Name}}?,INVOICE,check_invoice,5,4,pending
+P042,I have got to take a quick look at my invoice #37777,I need to glance at billing statement #37777.,INVOICE,check_invoice,5,4,pending
+P043,I need to see my goddamn invoices from last year,I need to view those damn billing statements from last year.,INVOICE,check_invoice,5,4,pending
+P044,I want assistance to check the bill #85632,Could you help me look up statement #85632?,INVOICE,check_invoice,5,4,pending
+P045,assistance to give a quick look at the bill #12588,Please help me take a look at billing statement #12588.,INVOICE,check_invoice,5,4,pending
+P046,could uhelp me seeing my invoices from {{Person Name}},Can you show me the billing statements from {{Person Name}}?,INVOICE,check_invoice,5,4,pending
+P047,could you help me find the bill #00108?,Could you locate billing statement #00108 for me?,INVOICE,check_invoice,5,4,pending
+P048,i dont know how i can take a quick look at the bill #37777,How can I view statement #37777 quickly?,INVOICE,check_invoice,5,4,pending
+P049,i dont know what i hve to do to see my bills from {{Person Name}},How do I look at the billing statements from {{Person Name}}?,INVOICE,check_invoice,5,4,pending
+P050,show me bill #00108,Display billing statement #00108.,INVOICE,check_invoice,5,4,pending
+P051,I do not know how to check your payment methods,How do I find out which ways I can pay you?,PAYMENT,check_payment_methods,7,5,pending
+P052,I don't know how I can see your payment methods,Where can I view the ways you let customers pay?,PAYMENT,check_payment_methods,7,5,pending
+P053,I want help seeing your available payment options,Could you show me the available ways to settle a purchase?,PAYMENT,check_payment_methods,7,5,pending
+P054,"I want to see the payment methods, help me",Please tell me which forms of payment are offered.,PAYMENT,check_payment_methods,7,5,pending
+P055,can you show me what payment methods are allowed ?,Which ways of paying do you permit?,PAYMENT,check_payment_methods,7,5,pending
+P056,help me check ur allowed payment modalities,Can you help me find out which forms of payment you take?,PAYMENT,check_payment_methods,7,5,pending
+P057,how to list ur allowed payment modalities,How can I display the ways you accept money?,PAYMENT,check_payment_methods,7,5,pending
+P058,is it possible to list the available payment modalities ?,Could I see a list of the ways customers can pay?,PAYMENT,check_payment_methods,7,5,pending
+P059,listing available payment modalities,List the ways I can pay.,PAYMENT,check_payment_methods,7,5,pending
+P060,where could I see what payment options you accept?,Where is the list of accepted ways to pay?,PAYMENT,check_payment_methods,7,5,pending
+P061,"I have got to see your money back policy, help me",Please show me the rules for getting my money returned.,REFUND,check_refund_policy,8,6,pending
+P062,I want help seeing in which situations can I request refunds,Could you explain when I qualify for my money back?,REFUND,check_refund_policy,8,6,pending
+P063,I want help to see in what situations can I ask for refunds,I'd like to know under what conditions I can get my money returned.,REFUND,check_refund_policy,8,6,pending
+P064,assistance to check in what cases can I ask to be refunded,Please help me find the conditions for reimbursement.,REFUND,check_refund_policy,8,6,pending
+P065,can i see in what situations can i ask for reimbursements,Can I find out when I'm eligible to have my money returned?,REFUND,check_refund_policy,8,6,pending
+P066,check under what circumstances can I ask for my money back,Find out when customers qualify to have their money returned.,REFUND,check_refund_policy,8,6,pending
+P067,help checking in which cases can I ask for reimbursements,Could you explain the circumstances that qualify for repayment?,REFUND,check_refund_policy,8,6,pending
+P068,help me seeing in what cases can I ask for refunds,Please show me when a customer can qualify for reimbursement.,REFUND,check_refund_policy,8,6,pending
+P069,help me to check ur money back guarantee,Can you explain your guarantee for returning customers' money?,REFUND,check_refund_policy,8,6,pending
+P070,help seeing in which situations can I request my money back,I'd like to know when I'm entitled to my money back.,REFUND,check_refund_policy,8,6,pending
+P071,I am trying to lodge a customer reclamation,I'm trying to formally express my dissatisfaction as a customer.,FEEDBACK,complaint,4,7,pending
+P072,I call to lodge a customer complaint against your company,I'm calling to formally raise a grievance about your business.,FEEDBACK,complaint,4,7,pending
+P073,I don't know what I need to do to make a customer complaint,How do I formally raise a grievance as a customer?,FEEDBACK,complaint,4,7,pending
+P074,"I have got to file a customer reclamation, how do I do it?",What's the procedure for submitting a customer grievance?,FEEDBACK,complaint,4,7,pending
+P075,I'm calling to lodge a claim against ur organization,I'm calling to formally raise a grievance against your organization.,FEEDBACK,complaint,4,7,pending
+P076,I'm calling to lodge a compaint,I'm calling because I want to submit a grievance.,FEEDBACK,complaint,4,7,pending
+P077,can you help me making a complaint?,Could you help me formally report my dissatisfaction?,FEEDBACK,complaint,4,7,pending
+P078,file reclamation,Submit a formal grievance.,FEEDBACK,complaint,4,7,pending
+P079,help me file a customer complaint,Please guide me through raising a customer grievance.,FEEDBACK,complaint,4,7,pending
+P080,help me make a complaint against ur business,Help me formally raise my dissatisfaction with your business.,FEEDBACK,complaint,4,7,pending
+P081,"I need to talk to customer support, how can I do it?",How can I get in touch with your customer care team?,CONTACT,contact_customer_service,2,8,pending
+P082,I want help to talk with customer support,Could you help me reach your customer care department?,CONTACT,contact_customer_service,2,8,pending
+P083,can I talk to customer uspport?,May I speak with your customer care team?,CONTACT,contact_customer_service,2,8,pending
+P084,check what hours I can reach customer support,When is your customer care team reachable?,CONTACT,contact_customer_service,2,8,pending
+P085,help me checking what hours customer support available is,Could you tell me when your customer care team is on duty?,CONTACT,contact_customer_service,2,8,pending
+P086,help me seeing what hours customer assistance available is,Please show me the operating hours of your customer care team.,CONTACT,contact_customer_service,2,8,pending
+P087,how do I check what hours I can ocntact customer service?,Where can I find the opening hours of your customer care department?,CONTACT,contact_customer_service,2,8,pending
+P088,i have got to see at what time customer support available is,I need to know when your customer care team is on duty.,CONTACT,contact_customer_service,2,8,pending
+P089,see at what time i can call customer support,Tell me when I can phone your customer care department.,CONTACT,contact_customer_service,2,8,pending
+P090,what fucking hours can I call customer support?,When the hell can I phone your customer care team?,CONTACT,contact_customer_service,2,8,pending
+P091,"I don't want a chatbot, direct to me a bloody agent","Get me a real person, not this damn automated chat.",CONTACT,contact_human_agent,2,9,pending
+P092,"I have to talk to an assistant, help me",Please connect me with a representative.,CONTACT,contact_human_agent,2,9,pending
+P093,I need assistance to speak with an agent,Could you put me through to a representative?,CONTACT,contact_human_agent,2,9,pending
+P094,I need help to talk to a person,Can you connect me with a real person?,CONTACT,contact_human_agent,2,9,pending
+P095,I need to speak with someone,I'd like to speak to somebody directly.,CONTACT,contact_human_agent,2,9,pending
+P096,help me contacting a fucking human agent,Please put me through to a damn real person.,CONTACT,contact_human_agent,2,9,pending
+P097,how do I talk to an operator?,How can I reach a live representative?,CONTACT,contact_human_agent,2,9,pending
+P098,how to talk to an assistant?,How can I get through to a representative?,CONTACT,contact_human_agent,2,9,pending
+P099,is it possible to chat with someone,Could I have a conversation with a real person?,CONTACT,contact_human_agent,2,9,pending
+P100,"you are not helpful at all, help me to chat with somebody",This isn't helping at all; please connect me with somebody else.,CONTACT,contact_human_agent,2,9,pending
+P101,I need assistance to create a {{Account Category}} account,Could you guide me through setting up a {{Account Category}} account?,ACCOUNT,create_account,0,10,pending
+P102,I want to know more about opening a {{Account Type}} account,I'd like details on getting a {{Account Type}} account started.,ACCOUNT,create_account,0,10,pending
+P103,I want to open a standard account,I'd like to set up a standard account.,ACCOUNT,create_account,0,10,pending
+P104,another standard accounmt for father,Set up an additional standard account for my dad.,ACCOUNT,create_account,0,10,pending
+P105,can you give me information about opening {{Account Type}} accounts?,Could you explain how to set up {{Account Type}} accounts?,ACCOUNT,create_account,0,10,pending
+P106,how do i open a {{Account Category}} account for my daughter,How can I set up a {{Account Category}} account for my daughter?,ACCOUNT,create_account,0,10,pending
+P107,i have a problem with opening a {{Account Type}} account,I'm having trouble setting up a {{Account Type}} account.,ACCOUNT,create_account,0,10,pending
+P108,is it possible to crewate a gold account,Can I set up a gold account?,ACCOUNT,create_account,0,10,pending
+P109,where to create a freemium account?,Where can I sign up for a freemium account?,ACCOUNT,create_account,0,10,pending
+P110,where to open a {{Account Category}} account?,Where do I sign up for a {{Account Category}} account?,ACCOUNT,create_account,0,10,pending
+P111,I do not know what I need to do to cancel my premium account,How do I permanently close my premium account?,ACCOUNT,delete_account,0,11,pending
+P112,I don't know what I need to do to close the {{Account Type}} account,How can I shut down the {{Account Type}} account?,ACCOUNT,delete_account,0,11,pending
+P113,"I don't need my standard account, help cancelling it",I no longer need my standard account; please help me close it.,ACCOUNT,delete_account,0,11,pending
+P114,can I remove a platinum account?,Can I permanently close a platinum account?,ACCOUNT,delete_account,0,11,pending
+P115,have a problem with a standard account cancellation,I'm having trouble closing a standard account.,ACCOUNT,delete_account,0,11,pending
+P116,i have a problem with the removal of my {{Account Type}} account,I'm struggling to shut down my {{Account Type}} account.,ACCOUNT,delete_account,0,11,pending
+P117,i have a question about the termination of a standard acount,I'd like to ask about closing a standard account.,ACCOUNT,delete_account,0,11,pending
+P118,i want assistance cancelling an {{Account Category}} account,Please help me shut down a {{Account Category}} account.,ACCOUNT,delete_account,0,11,pending
+P119,problem with standard account removals,I'm having difficulty closing standard accounts.,ACCOUNT,delete_account,0,11,pending
+P120,problems with the deletion of my {{Account Type}} accoun,I'm running into trouble closing my {{Account Type}} account.,ACCOUNT,delete_account,0,11,pending
+P121,I am calling to check what bloody shipping methods I have,I'm calling to find out what damn ways you can send my package.,DELIVERY,delivery_options,3,12,pending
+P122,I am trying to check what shipping methods are available,I'd like to find out the different ways parcels can be sent.,DELIVERY,delivery_options,3,12,pending
+P123,I don't know what I need to do to see the shipment options,How can I find out which ways you send parcels?,DELIVERY,delivery_options,3,12,pending
+P124,"I want to see the methods for delivery, can you help me?",Could you tell me the different ways you can get goods to me?,DELIVERY,delivery_options,3,12,pending
+P125,I'm trying to check what options for delivery are there,I'm looking for the available ways to have goods sent to me.,DELIVERY,delivery_options,3,12,pending
+P126,can i place an order frim {{Delivery Country}},Do you accept purchases from {{Delivery Country}}?,DELIVERY,delivery_options,3,12,pending
+P127,can you help me checking what shipping options I have?,Could you tell me which ways I can have my package sent?,DELIVERY,delivery_options,3,12,pending
+P128,i have got to see the shipping options help me,Please show me the available ways to have goods sent.,DELIVERY,delivery_options,3,12,pending
+P129,what do I have to do to see the delivery options?,How can I find out the different ways you bring goods to customers?,DELIVERY,delivery_options,3,12,pending
+P130,what do I need to do to see what delivery options you offer?,How do I find out which ways you can send goods to me?,DELIVERY,delivery_options,3,12,pending
+P131,I need help to check when my purchase is going to arive,Could you tell me when I should expect to receive my purchase?,DELIVERY,delivery_period,3,13,pending
+P132,"I want to see when my shipment is going to arrive, help me",Please help me find out when my package should reach me.,DELIVERY,delivery_period,3,13,pending
+P133,"I want to see when will my item arrive, how do I do it?",How can I find out the expected arrival date of my item?,DELIVERY,delivery_period,3,13,pending
+P134,can you help me to check how soon can I expect the parcel?,Could you tell me how much longer until the parcel reaches me?,DELIVERY,delivery_period,3,13,pending
+P135,help me checking how soon can I expect my order,Please help me find out when I should expect my purchase.,DELIVERY,delivery_period,3,13,pending
+P136,help me to see how long it takes for the article to arrive,Could you tell me the expected transit time for the item?,DELIVERY,delivery_period,3,13,pending
+P137,how do i see how long it takes for my delivery to arrive,How can I find out the expected transit time for my package?,DELIVERY,delivery_period,3,13,pending
+P138,i need help to check how long it takes for my item to arrive,Could you help me find out how many days until my item reaches me?,DELIVERY,delivery_period,3,13,pending
+P139,is it possible to check when my purchase is going to arrive?,Can I find out the expected arrival date of my purchase?,DELIVERY,delivery_period,3,13,pending
+P140,where to check how long it takes for my shipment to arrive?,Where can I find the estimated transit time for my package?,DELIVERY,delivery_period,3,13,pending
+P141,I don't know how to correct the data included on my account,How can I fix incorrect information in my account?,ACCOUNT,edit_account,0,14,pending
+P142,"I have to edit some of the details on my profile, help me",Please help me revise some information in my profile.,ACCOUNT,edit_account,0,14,pending
+P143,correct details on freemium account,Fix the information in my freemium account.,ACCOUNT,edit_account,0,14,pending
+P144,correct information on {{Account Type}} account,Revise the information in my {{Account Type}} account.,ACCOUNT,edit_account,0,14,pending
+P145,edit details oon {{Account Category}} account,Revise the information in my {{Account Category}} account.,ACCOUNT,edit_account,0,14,pending
+P146,editing info on standard account,Revise the information in my standard account.,ACCOUNT,edit_account,0,14,pending
+P147,modify data on premium account,Revise the information in my premium account.,ACCOUNT,edit_account,0,14,pending
+P148,update pro account,Revise my pro account information.,ACCOUNT,edit_account,0,14,pending
+P149,wanna modify the fucking personal info could uhelp me,Could you help me revise my damn personal information?,ACCOUNT,edit_account,0,14,pending
+P150,want help editing my bloody personal data,Please help me revise my damn personal information.,ACCOUNT,edit_account,0,14,pending
+P151,I call to get my bill #37777,I'm calling to obtain a copy of statement #37777.,INVOICE,get_invoice,5,15,pending
+P152,I don't know wat I have to do to download my bill #00108,How do I save a copy of billing statement #00108?,INVOICE,get_invoice,5,15,pending
+P153,can uhelp me getting the bill from four last years,Could you help me obtain the billing document covering the past four years?,INVOICE,get_invoice,5,15,pending
+P154,can you send me my bills from {{Person Name}}?,Could you forward my billing statements from {{Person Name}} to me?,INVOICE,get_invoice,5,15,pending
+P155,get bill from {{Person Name}},Obtain a copy of the billing statement from {{Person Name}}.,INVOICE,get_invoice,5,15,pending
+P156,get invoice #12588,Obtain a copy of statement #12588.,INVOICE,get_invoice,5,15,pending
+P157,how can I get the bills from {{Person Name}}?,How can I obtain copies of the billing statements from {{Person Name}}?,INVOICE,get_invoice,5,15,pending
+P158,i dont know what i need to do to get the bill #00108,How do I obtain a copy of statement #00108?,INVOICE,get_invoice,5,15,pending
+P159,wanna get my bill{{Invoice Number}} can uhelp me,Could you help me obtain a copy of statement {{Invoice Number}}?,INVOICE,get_invoice,5,15,pending
+P160,where can i get the invoices from {{Person Name}},Where can I obtain copies of the billing statements from {{Person Name}}?,INVOICE,get_invoice,5,15,pending
+P161,I am trying to receive a compensation,I'm trying to get compensated.,REFUND,get_refund,8,16,pending
+P162,I need assistance asking for compensations of money,Could you help me request monetary reimbursement?,REFUND,get_refund,8,16,pending
+P163,i dont know what i have to do to receive a compensation,How do I go about getting compensated?,REFUND,get_refund,8,16,pending
+P164,i need help to ask for a refund of my money,Please help me request my money back.,REFUND,get_refund,8,16,pending
+P165,i want assistance obtaining a compensation of money,Could you help me obtain monetary reimbursement?,REFUND,get_refund,8,16,pending
+P166,i want assistance requesting a compnesation of my money,Please guide me through asking for my money back.,REFUND,get_refund,8,16,pending
+P167,is it possible to ask for a refund of my money?,Can I request that my money be returned?,REFUND,get_refund,8,16,pending
+P168,is it possible to obtain a restitution of money,Is there a way to have my money returned?,REFUND,get_refund,8,16,pending
+P169,where do I demand a rebate ofb money?,Where can I request that my money be returned?,REFUND,get_refund,8,16,pending
+P170,would it be possible to get a refund?,Could I have my money returned?,REFUND,get_refund,8,16,pending
+P171,I have to unsubscribe from your newsletter,I need to stop receiving your regular news emails.,SUBSCRIPTION,newsletter_subscription,10,17,pending
+P172,I need assistance to subscribe to your company newsletter,Please help me join your company's news mailing list.,SUBSCRIPTION,newsletter_subscription,10,17,pending
+P173,I need information about subscribing to your newsletter,I'd like details on joining your news mailing list.,SUBSCRIPTION,newsletter_subscription,10,17,pending
+P174,can you help md unsubscribing to your company newsletter?,Could you help me stop receiving your company's news emails?,SUBSCRIPTION,newsletter_subscription,10,17,pending
+P175,help me receive your corporate newsletter,Please add me to your company's news mailing list.,SUBSCRIPTION,newsletter_subscription,10,17,pending
+P176,help me signing up to the newsletter,Could you help me join your news mailing list?,SUBSCRIPTION,newsletter_subscription,10,17,pending
+P177,how can I receive your newsletter?,How can I get your regular news emails?,SUBSCRIPTION,newsletter_subscription,10,17,pending
+P178,wanna know about cancelling the newsletter subscription,I'd like to know how to stop receiving your news emails.,SUBSCRIPTION,newsletter_subscription,10,17,pending
+P179,were to sign up to the newsletter?,Where do I join your news mailing list?,SUBSCRIPTION,newsletter_subscription,10,17,pending
+P180,where could i cancel mycorporate newsletter subscription,Where can I opt out of my company's news mailing list?,SUBSCRIPTION,newsletter_subscription,10,17,pending
+P181,I am trying to inform of issues with payment,I'm trying to report difficulties when paying.,PAYMENT,payment_issue,7,18,pending
+P182,I have got to inform of fucking problems with payments,I need to report these damn difficulties with paying.,PAYMENT,payment_issue,7,18,pending
+P183,I want to inform of problems with payment,I'd like to report difficulties when paying.,PAYMENT,payment_issue,7,18,pending
+P184,assistance informing of errors with payment,Please help me report mistakes that occur when paying.,PAYMENT,payment_issue,7,18,pending
+P185,how do i inform of payment provlems,How can I report difficulties when trying to pay?,PAYMENT,payment_issue,7,18,pending
+P186,i dont know how to inform of paymentissues,I'm unsure how to report difficulties with paying.,PAYMENT,payment_issue,7,18,pending
+P187,need help solving an error wity online payments,Please help me fix an error when paying over the internet.,PAYMENT,payment_issue,7,18,pending
+P188,notify of troubles with payment,Report difficulties when trying to pay.,PAYMENT,payment_issue,7,18,pending
+P189,solve payment error,Fix an error that occurs when paying.,PAYMENT,payment_issue,7,18,pending
+P190,where do i notify of a problem with online payments,Where can I report difficulties paying over the internet?,PAYMENT,payment_issue,7,18,pending
+P191,I don't know how I could order something,How do I go about buying something?,ORDER,place_order,6,19,pending
+P192,I need help ordering several of your item,Could you help me purchase several of your products?,ORDER,place_order,6,19,pending
+P193,adsistance earning several of your product,Please help me acquire several of your products.,ORDER,place_order,6,19,pending
+P194,help me to do a purchase,Please guide me through buying something.,ORDER,place_order,6,19,pending
+P195,help to buy an few of your product,Could you help me purchase a few of your products?,ORDER,place_order,6,19,pending
+P196,how to shop some items?,How can I purchase some goods?,ORDER,place_order,6,19,pending
+P197,i do not know what i have to do to earn some items,How do I go about acquiring some goods?,ORDER,place_order,6,19,pending
+P198,i have got to buy some items how can i do it,I need to purchase a few things; what's the procedure?,ORDER,place_order,6,19,pending
+P199,is it possible to acquire several of ur article,Can I buy several of your products?,ORDER,place_order,6,19,pending
+P200,what do I have to do to shop several of your item?,How can I purchase several of your products?,ORDER,place_order,6,19,pending
+P201,I can't reset my account access key,I'm unable to restore my account login credentials.,ACCOUNT,recover_password,0,20,pending
+P202,I need assistance restoring my user account password,Please help me regain access to my account by restoring my login credentials.,ACCOUNT,recover_password,0,20,pending
+P203,could I retrieve the password of my user account?,Can I get back the secret code I use to sign into my account?,ACCOUNT,recover_password,0,20,pending
+P204,help me to restore the access key of my user profile,Please help me regain the credentials for signing into my profile.,ACCOUNT,recover_password,0,20,pending
+P205,how acn i get information about forgotten access keys,Where can I find guidance on lost login credentials?,ACCOUNT,recover_password,0,20,pending
+P206,how to retrieve my password?,How can I get back my login credentials?,ACCOUNT,recover_password,0,20,pending
+P207,i cannot retrieve the passqord of my profile,I'm unable to get back the credentials for my profile.,ACCOUNT,recover_password,0,20,pending
+P208,i have problesm with my forgotten pwd,I'm having trouble because I've forgotten my login credentials.,ACCOUNT,recover_password,0,20,pending
+P209,i try to recover my account pass,I'm trying to regain the credentials for signing into my account.,ACCOUNT,recover_password,0,20,pending
+P210,where do I retrieve the access key of my user?,Where can I get back the secret code for my user profile?,ACCOUNT,recover_password,0,20,pending
+P211,I can't notify of problems with a registration,I'm unable to report difficulties with signing up.,ACCOUNT,registration_problems,0,21,pending
+P212,"I can't open a user , want help reporting a signup problem",I can't set up a profile; please help me report the sign-up difficulty.,ACCOUNT,registration_problems,0,21,pending
+P213,"I cannot create a user, help informing of a signup problem",I can't set up a profile; please help me report what's going wrong.,ACCOUNT,registration_problems,0,21,pending
+P214,"I cannot register, how do I notify of signup errors?",I can't sign up; where can I report the errors?,ACCOUNT,registration_problems,0,21,pending
+P215,I do not know how I can inform of problems with signuo,How can I report difficulties when signing up?,ACCOUNT,registration_problems,0,21,pending
+P216,I have a question about opening user profiles,I'd like to ask about setting up user profiles.,ACCOUNT,registration_problems,0,21,pending
+P217,assistance informing of an issue with registrations,Please help me report a difficulty with signing up.,ACCOUNT,registration_problems,0,21,pending
+P218,i cant report a problem with registrations,I'm unable to report difficulties with signing up for an account.,ACCOUNT,registration_problems,0,21,pending
+P219,need assistance to notify of an issue with sign-up,Could you help me report a difficulty with signing up?,ACCOUNT,registration_problems,0,21,pending
+P220,wanna inform of a damn signup problem could uhelp me,Could you help me report this damn difficulty with signing up?,ACCOUNT,registration_problems,0,21,pending
+P221,I do not know how I can write an opinion about a product,How can I share my thoughts about a product?,FEEDBACK,review,4,22,pending
+P222,I do not know how to send feedback about your services,How do I share my thoughts on the services you provide?,FEEDBACK,review,4,22,pending
+P223,"I have got to leave feedback, could I get some help?",Could you help me share my experience?,FEEDBACK,review,4,22,pending
+P224,"I have to leave a comment for a product, I need assistance",Please help me post my thoughts about a product.,FEEDBACK,review,4,22,pending
+P225,"I need to leave a review about a product, how to do it?",How can I share my evaluation of a product?,FEEDBACK,review,4,22,pending
+P226,i have to write a comment for a service how can i do it,How do I post my thoughts about a service?,FEEDBACK,review,4,22,pending
+P227,i need assistance leaving a review about ur company,Please help me share my evaluation of your business.,FEEDBACK,review,4,22,pending
+P228,is there an address to submit an opinion for a product?,Is there somewhere I can send my thoughts about a product?,FEEDBACK,review,4,22,pending
+P229,need to leave a fucking review for ur products,I need to post my damn evaluation of your products.,FEEDBACK,review,4,22,pending
+P230,where can i submit fedback for ur products,Where can I share my thoughts about your products?,FEEDBACK,review,4,22,pending
+P231,I don't know what I have to do to set up my shipping address,How do I register the destination for my packages?,SHIPPING,set_up_shipping_address,9,23,pending
+P232,I have a problem setting up the new delivery address,I'm having trouble registering a new destination for deliveries.,SHIPPING,set_up_shipping_address,9,23,pending
+P233,"I have got to enter a new shipping address, help me",Please help me register a new destination for my packages.,SHIPPING,set_up_shipping_address,9,23,pending
+P234,I need to set up a secondary shipping address,I need to register an additional destination for my packages.,SHIPPING,set_up_shipping_address,9,23,pending
+P235,I want assistnace setting up a secondary shipping address,Could you help me register a second destination for deliveries?,SHIPPING,set_up_shipping_address,9,23,pending
+P236,could you help me enter the new shipping address?,Can you help me register the new destination for my packages?,SHIPPING,set_up_shipping_address,9,23,pending
+P237,i want assistance to submit a shipping address,Please help me provide the destination for my packages.,SHIPPING,set_up_shipping_address,9,23,pending
+P238,want help to submit another shipping address,Could you help me register an additional destination for my packages?,SHIPPING,set_up_shipping_address,9,23,pending
+P239,what do I have to do to submit thw delivery address?,How do I provide the destination for my deliveries?,SHIPPING,set_up_shipping_address,9,23,pending
+P240,where can I submit a shipping address?,Where can I provide the destination for my packages?,SHIPPING,set_up_shipping_address,9,23,pending
+P241,"I have got to switch to the standard account , help me",Please help me move over to the standard account.,ACCOUNT,switch_account,0,24,pending
+P242,I want assistance to change to the {{Account Category}} account,Could you help me move over to the {{Account Category}} account?,ACCOUNT,switch_account,0,24,pending
+P243,assistance to change to the freemium account,Please help me move over to the freemium account.,ACCOUNT,switch_account,0,24,pending
+P244,can ya help me to switch to the standard account,Could you help me move over to the standard account?,ACCOUNT,switch_account,0,24,pending
+P245,help changing to the pro account,Please help me move over to the pro account.,ACCOUNT,switch_account,0,24,pending
+P246,how to change to the {{Account Category}} account,How do I move over to the {{Account Category}} account?,ACCOUNT,switch_account,0,24,pending
+P247,need help using the freemium account,Could you help me use the freemium account instead?,ACCOUNT,switch_account,0,24,pending
+P248,switching to premium account,Moving over to the premium account.,ACCOUNT,switch_account,0,24,pending
+P249,wanna use theFreemium account i need help,I'd like to use the freemium account; please help me.,ACCOUNT,switch_account,0,24,pending
+P250,want assistance switching to the premium cacount,Please help me move over to the premium account.,ACCOUNT,switch_account,0,24,pending
+P251,I am trying to check purchase {{Order Number}} current status,I'd like an update on the progress of purchase {{Order Number}}.,ORDER,track_order,6,25,pending
+P252,I don't know how I can locate purchase {{Order Number}},How can I find out where purchase {{Order Number}} is?,ORDER,track_order,6,25,pending
+P253,assistance to check the current status of order {{Order Number}},Please help me find out the progress of order {{Order Number}}.,ORDER,track_order,6,25,pending
+P254,hlw do i check the ETA of purchase {{Order Number}},How can I find the estimated arrival time for purchase {{Order Number}}?,ORDER,track_order,6,25,pending
+P255,how do i check the eta of purchase {{Order Number}},Where can I look up the expected arrival time of purchase {{Order Number}}?,ORDER,track_order,6,25,pending
+P256,i do not know how i cancheck the eta of purchase {{Order Number}},I'm unsure how to find the expected arrival time of purchase {{Order Number}}.,ORDER,track_order,6,25,pending
+P257,i dont know how i could check purchase {{Order Number}} status,How can I find out what's happening with purchase {{Order Number}}?,ORDER,track_order,6,25,pending
+P258,i want assistance to see the status of purchase {{Order Number}},Could you give me an update on purchase {{Order Number}}?,ORDER,track_order,6,25,pending
+P259,show me the eta of the order {{Order Number}},Tell me the expected arrival time of order {{Order Number}}.,ORDER,track_order,6,25,pending
+P260,where to see the ETA of the purchase {{Order Number}}?,Where is the estimated arrival time for purchase {{Order Number}} displayed?,ORDER,track_order,6,25,pending
+P261,I am trying to check my compensation current status,I'd like an update on the progress of my reimbursement.,REFUND,track_refund,8,26,pending
+P262,"I am waiting for a refund of {{Currency Symbol}}{{Refund Amount}}, was it processed",I'm expecting {{Currency Symbol}}{{Refund Amount}} back; has it gone through?,REFUND,track_refund,8,26,pending
+P263,"I have to track my compensation, can you help me?",Could you help me find out what's happening with my reimbursement?,REFUND,track_refund,8,26,pending
+P264,I need assistance seeing my reimbursement current status,Please help me find out how far along my repayment is.,REFUND,track_refund,8,26,pending
+P265,I need to track my fucking compensation,I need an update on my damn reimbursement.,REFUND,track_refund,8,26,pending
+P266,I want help to see if there are any news on the compensation,Could you tell me whether there's been any progress on my repayment?,REFUND,track_refund,8,26,pending
+P267,assistance seeing if there are any news on my reimbursement,Please help me find out whether there's any update on my repayment.,REFUND,track_refund,8,26,pending
+P268,could i know if there are any news on the refund,Has there been any progress on getting my money back?,REFUND,track_refund,8,26,pending
+P269,how can i check the current status of my compensation,How can I find out how far along my reimbursement is?,REFUND,track_refund,8,26,pending
+P270,i expect a restitution of {{Currency Symbol}}{{Refund Amount}} has it been processed already,I'm expecting {{Currency Symbol}}{{Refund Amount}} back; has it gone through yet?,REFUND,track_refund,8,26,pending

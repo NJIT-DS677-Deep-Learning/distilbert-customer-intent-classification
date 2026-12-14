@@ -1,0 +1,116 @@
+{
+    "experiment": "Meaning-preserving paraphrasing",
+    "sample_size": 270,
+    "intent_classes": 27,
+    "category_classes": 11,
+    "samples_per_intent": 10,
+    "retraining": false,
+    "paraphrase_source": "ChatGPT",
+    "device": "mps",
+    "review_status_counts": {
+        "pending": 270
+    },
+    "baseline": {
+        "original": {
+            "inference_seconds": 0.07837808271870017,
+            "category": {
+                "accuracy": 0.9925925925925926,
+                "macro_precision": 0.993939393939394,
+                "macro_recall": 0.993939393939394,
+                "macro_f1": 0.993939393939394
+            },
+            "intent": {
+                "accuracy": 0.9777777777777777,
+                "macro_precision": 0.9791245791245792,
+                "macro_recall": 0.9777777777777777,
+                "macro_f1": 0.977709706364677
+            }
+        },
+        "perturbed": {
+            "inference_seconds": 0.0025519998744130135,
+            "category": {
+                "accuracy": 0.7666666666666667,
+                "macro_precision": 0.8321833478506885,
+                "macro_recall": 0.6651515151515152,
+                "macro_f1": 0.6974182660766597
+            },
+            "intent": {
+                "accuracy": 0.6074074074074074,
+                "macro_precision": 0.6601499656238218,
+                "macro_recall": 0.6074074074074074,
+                "macro_f1": 0.573065744125106
+            }
+        },
+        "degradation": {
+            "category": {
+                "macro_f1_drop_pp": 29.65211278627343,
+                "accuracy_drop_pp": 22.592592592592588,
+                "correct_to_incorrect": 62,
+                "incorrect_to_correct": 1,
+                "prediction_changes": 63
+            },
+            "intent": {
+                "macro_f1_drop_pp": 40.4643962239571,
+                "accuracy_drop_pp": 37.03703703703704,
+                "correct_to_incorrect": 102,
+                "incorrect_to_correct": 2,
+                "prediction_changes": 105
+            }
+        }
+    },
+    "distilbert": {
+        "original": {
+            "inference_seconds": 3.4921497087925673,
+            "category": {
+                "accuracy": 1.0,
+                "macro_precision": 1.0,
+                "macro_recall": 1.0,
+                "macro_f1": 1.0
+            },
+            "intent": {
+                "accuracy": 0.9962962962962963,
+                "macro_precision": 0.9966329966329966,
+                "macro_recall": 0.9962962962962962,
+                "macro_f1": 0.9962870138308736
+            }
+        },
+        "perturbed": {
+            "inference_seconds": 0.84448212524876,
+            "category": {
+                "accuracy": 0.9,
+                "macro_precision": 0.8933140051541811,
+                "macro_recall": 0.8636363636363636,
+                "macro_f1": 0.8697465163855577
+            },
+            "intent": {
+                "accuracy": 0.8518518518518519,
+                "macro_precision": 0.8749463499463498,
+                "macro_recall": 0.8518518518518519,
+                "macro_f1": 0.8489564558921133
+            }
+        },
+        "degradation": {
+            "category": {
+                "macro_f1_drop_pp": 13.025348361444234,
+                "accuracy_drop_pp": 9.999999999999998,
+                "correct_to_incorrect": 27,
+                "incorrect_to_correct": 0,
+                "prediction_changes": 27
+            },
+            "intent": {
+                "macro_f1_drop_pp": 14.733055793876026,
+                "accuracy_drop_pp": 14.444444444444448,
+                "correct_to_incorrect": 39,
+                "incorrect_to_correct": 0,
+                "prediction_changes": 39
+            }
+        }
+    },
+    "robustness_comparison": {
+        "baseline_intent_f1_drop_pp": 40.4643962239571,
+        "distilbert_intent_f1_drop_pp": 14.733055793876026,
+        "distilbert_robustness_advantage_pp": 25.731340430081076,
+        "distilbert_perturbed_f1_advantage_pp": 27.58907117670073
+    },
+    "total_runtime_seconds": 11.055259000044316
+}

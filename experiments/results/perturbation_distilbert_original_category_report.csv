@@ -1,0 +1,15 @@
+,precision,recall,f1-score,support
+ACCOUNT,1.0,1.0,1.0,60.0
+CANCEL,1.0,1.0,1.0,10.0
+CONTACT,1.0,1.0,1.0,20.0
+DELIVERY,1.0,1.0,1.0,20.0
+FEEDBACK,1.0,1.0,1.0,20.0
+INVOICE,1.0,1.0,1.0,20.0
+ORDER,1.0,1.0,1.0,40.0
+PAYMENT,1.0,1.0,1.0,20.0
+REFUND,1.0,1.0,1.0,30.0
+SHIPPING,1.0,1.0,1.0,20.0
+SUBSCRIPTION,1.0,1.0,1.0,10.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,270.0
+weighted avg,1.0,1.0,1.0,270.0
