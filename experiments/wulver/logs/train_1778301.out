@@ -1,0 +1,183 @@
+========================================
+DUAL-HEAD DISTILBERT TRAINING
+========================================
+Job ID: 1778301
+Node: n0802
+Start time: Sun Dec 13 07:14:25 PM EST 2026
+Working directory: /mmfs1/home/sre25/distilbert-customer-intent-classification
+Git commit: c8247faa76b92dc19bcb3e2e88b151d3e2b37c4a
+========================================
+Python environment:
+/home/sre25/.conda/envs/distilbert-project/bin/python
+Python 3.11.18
+GPU information:
+Sun Dec 13 19:14:27 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.159.04             Driver Version: 580.159.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-PCIE-40GB          On  |   00000000:3B:00.0 Off |                   On |
+| N/A   64C    P0            247W /  250W |    7289MiB /  40960MiB |     N/A      Default |
+|                                         |                        |              Enabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100-PCIE-40GB          On  |   00000000:D8:00.0 Off |                   On |
+| N/A   60C    P0            192W /  250W |    3723MiB /  40960MiB |     N/A      Default |
+|                                         |                        |              Enabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| MIG devices:                                                                            |
++------------------+----------------------------------+-----------+-----------------------+
+| GPU  GI  CI  MIG |              Shared Memory-Usage |        Vol|        Shared         |
+|      ID  ID  Dev |                Shared BAR1-Usage | SM     Unc| CE ENC  DEC  OFA  JPG |
+|                  |                                  |        ECC|                       |
+|==================+==================================+===========+=======================|
+|  1    4   0   0  |              71MiB /  9984MiB    | 28      0 |  2   0    1    0    0 |
+|                  |               0MiB /  6105MiB    |           |                       |
++------------------+----------------------------------+-----------+-----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0    5    0            29400      C   python                                 1808MiB |
+|    0    6    0            29401      C   python                                 1808MiB |
+|    0    3    0            29402      C   python                                 1808MiB |
+|    0    4    0            29403      C   python                                 1584MiB |
++-----------------------------------------------------------------------------------------+
+PyTorch: 2.14.1+cu126
+CUDA version: 12.6
+Transformers: 5.27.1
+Datasets: 5.2.0
+Scikit-learn: 1.9.1
+CUDA available: True
+GPU: NVIDIA A100-PCIE-40GB MIG 2g.10gb
+GPU memory (GB): 9.75
+Starting DistilBERT training...
+
+TRAINING CONFIGURATION
+============================================================
+Device: cuda
+Model: distilbert/distilbert-base-uncased
+Epochs: 3
+Batch size: 16
+Learning rate: 2e-05
+Maximum sequence length: 128
+Dropout: 0.1
+Random seed: 42
+Training records: 19,419
+Validation records: 2,427
+Smoke test: False
+Total parameters: 66,392,102
+Trainable parameters: 66,392,102
+
+EPOCH 1/3
+============================================================
+Epoch 1 | Batch 100/1214 | Loss: 2.8428 | Elapsed: 9.3s
+Epoch 1 | Batch 200/1214 | Loss: 2.5477 | Elapsed: 13.7s
+Epoch 1 | Batch 300/1214 | Loss: 2.0213 | Elapsed: 18.1s
+Epoch 1 | Batch 400/1214 | Loss: 1.5935 | Elapsed: 22.5s
+Epoch 1 | Batch 500/1214 | Loss: 1.2971 | Elapsed: 26.8s
+Epoch 1 | Batch 600/1214 | Loss: 1.0920 | Elapsed: 31.2s
+Epoch 1 | Batch 700/1214 | Loss: 0.9417 | Elapsed: 35.6s
+Epoch 1 | Batch 800/1214 | Loss: 0.8282 | Elapsed: 40.0s
+Epoch 1 | Batch 900/1214 | Loss: 0.7398 | Elapsed: 44.3s
+Epoch 1 | Batch 1000/1214 | Loss: 0.6686 | Elapsed: 48.6s
+Epoch 1 | Batch 1100/1214 | Loss: 0.6100 | Elapsed: 52.9s
+Epoch 1 | Batch 1200/1214 | Loss: 0.5606 | Elapsed: 57.2s
+Epoch 1 | Batch 1214/1214 | Loss: 0.5545 | Elapsed: 57.9s
+
+EPOCH SUMMARY
+============================================================
+Training loss: 0.5545
+Validation loss: 0.0151
+Validation category Macro-F1: 0.9988
+Validation intent Macro-F1: 0.9939
+New best model checkpoint saved.
+
+EPOCH 2/3
+============================================================
+Epoch 2 | Batch 100/1214 | Loss: 0.0151 | Elapsed: 4.3s
+Epoch 2 | Batch 200/1214 | Loss: 0.0141 | Elapsed: 8.6s
+Epoch 2 | Batch 300/1214 | Loss: 0.0139 | Elapsed: 12.9s
+Epoch 2 | Batch 400/1214 | Loss: 0.0133 | Elapsed: 17.2s
+Epoch 2 | Batch 500/1214 | Loss: 0.0125 | Elapsed: 21.6s
+Epoch 2 | Batch 600/1214 | Loss: 0.0122 | Elapsed: 26.0s
+Epoch 2 | Batch 700/1214 | Loss: 0.0117 | Elapsed: 30.3s
+Epoch 2 | Batch 800/1214 | Loss: 0.0113 | Elapsed: 34.6s
+Epoch 2 | Batch 900/1214 | Loss: 0.0109 | Elapsed: 38.9s
+Epoch 2 | Batch 1000/1214 | Loss: 0.0108 | Elapsed: 43.2s
+Epoch 2 | Batch 1100/1214 | Loss: 0.0105 | Elapsed: 47.5s
+Epoch 2 | Batch 1200/1214 | Loss: 0.0103 | Elapsed: 51.8s
+Epoch 2 | Batch 1214/1214 | Loss: 0.0102 | Elapsed: 52.4s
+
+EPOCH SUMMARY
+============================================================
+Training loss: 0.0102
+Validation loss: 0.0087
+Validation category Macro-F1: 0.9988
+Validation intent Macro-F1: 0.9974
+New best model checkpoint saved.
+
+EPOCH 3/3
+============================================================
+Epoch 3 | Batch 100/1214 | Loss: 0.0067 | Elapsed: 4.4s
+Epoch 3 | Batch 200/1214 | Loss: 0.0062 | Elapsed: 8.7s
+Epoch 3 | Batch 300/1214 | Loss: 0.0056 | Elapsed: 13.0s
+Epoch 3 | Batch 400/1214 | Loss: 0.0052 | Elapsed: 17.3s
+Epoch 3 | Batch 500/1214 | Loss: 0.0052 | Elapsed: 21.6s
+Epoch 3 | Batch 600/1214 | Loss: 0.0051 | Elapsed: 25.9s
+Epoch 3 | Batch 700/1214 | Loss: 0.0050 | Elapsed: 30.2s
+Epoch 3 | Batch 800/1214 | Loss: 0.0050 | Elapsed: 34.5s
+Epoch 3 | Batch 900/1214 | Loss: 0.0050 | Elapsed: 38.9s
+Epoch 3 | Batch 1000/1214 | Loss: 0.0049 | Elapsed: 43.3s
+Epoch 3 | Batch 1100/1214 | Loss: 0.0048 | Elapsed: 47.6s
+Epoch 3 | Batch 1200/1214 | Loss: 0.0047 | Elapsed: 52.0s
+Epoch 3 | Batch 1214/1214 | Loss: 0.0047 | Elapsed: 52.6s
+
+EPOCH SUMMARY
+============================================================
+Training loss: 0.0047
+Validation loss: 0.0076
+Validation category Macro-F1: 0.9991
+Validation intent Macro-F1: 0.9979
+New best model checkpoint saved.
+
+FINAL DISTILBERT TEST RESULTS
+============================================================
+
+Category Classification
+accuracy: 1.0000
+macro_precision: 1.0000
+macro_recall: 1.0000
+macro_f1: 1.0000
+
+Intent Classification
+accuracy: 0.9992
+macro_precision: 0.9992
+macro_recall: 0.9987
+macro_f1: 0.9989
+
+Best epoch: 3
+Training time: 169.52s
+
+CLAIM EVALUATION
+============================================================
+Baseline Intent Macro-F1: 0.9932
+DistilBERT Intent Macro-F1: 0.9989
+Improvement: 0.57 percentage points
+Claim not supported.
+
+DISTILBERT TRAINING COMPLETE
+============================================================
+Results saved to: experiments/results
+Figures saved to: experiments/figures
+Checkpoint saved to: checkpoints/distilbert/best_model.pt
+========================================
+TRAINING COMPLETED SUCCESSFULLY
+End time: Sun Dec 13 07:19:22 PM EST 2026
+========================================

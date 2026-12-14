@@ -1,0 +1,74 @@
+[
+    {
+        "epoch": 1,
+        "training": {
+            "loss": 0.5545327307977639,
+            "category_loss": 0.40164692496619125,
+            "intent_loss": 0.7074185367007001,
+            "training_seconds": 57.86244681399967
+        },
+        "validation": {
+            "loss": 0.01514882854518696,
+            "category": {
+                "accuracy": 0.9987639060568603,
+                "macro_precision": 0.9987246804673564,
+                "macro_recall": 0.9989074347719434,
+                "macro_f1": 0.9988144500951411
+            },
+            "intent": {
+                "accuracy": 0.9950556242274413,
+                "macro_precision": 0.9951366250100752,
+                "macro_recall": 0.9930980248440565,
+                "macro_f1": 0.9939407184795166
+            }
+        }
+    },
+    {
+        "epoch": 2,
+        "training": {
+            "loss": 0.010225741746772824,
+            "category_loss": 0.00591407984410179,
+            "intent_loss": 0.014537403662177064,
+            "training_seconds": 52.37973208299991
+        },
+        "validation": {
+            "loss": 0.008732219290741933,
+            "category": {
+                "accuracy": 0.9987639060568603,
+                "macro_precision": 0.9987246804673564,
+                "macro_recall": 0.9989074347719434,
+                "macro_f1": 0.9988144500951411
+            },
+            "intent": {
+                "accuracy": 0.9975278121137207,
+                "macro_precision": 0.9971472810603246,
+                "macro_recall": 0.9975952673442522,
+                "macro_f1": 0.9973544362700791
+            }
+        }
+    },
+    {
+        "epoch": 3,
+        "training": {
+            "loss": 0.0046891774533194585,
+            "category_loss": 0.003001977643978868,
+            "intent_loss": 0.006376377269949869,
+            "training_seconds": 52.613420417999805
+        },
+        "validation": {
+            "loss": 0.007613044555042266,
+            "category": {
+                "accuracy": 0.9991759373712402,
+                "macro_precision": 0.9991838172901296,
+                "macro_recall": 0.9990770412848335,
+                "macro_f1": 0.9991283197584998
+            },
+            "intent": {
+                "accuracy": 0.9979398434281005,
+                "macro_precision": 0.9977879051006169,
+                "macro_recall": 0.9980259305656131,
+                "macro_f1": 0.997892896993765
+            }
+        }
+    }
+]

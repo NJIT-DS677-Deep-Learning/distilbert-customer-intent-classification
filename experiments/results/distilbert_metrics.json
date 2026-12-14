@@ -1,0 +1,43 @@
+{
+    "model": "Dual-head DistilBERT",
+    "pretrained_model": "distilbert/distilbert-base-uncased",
+    "device": "cuda",
+    "configuration": {
+        "epochs": 3,
+        "batch_size": 16,
+        "learning_rate": 2e-05,
+        "max_length": 128,
+        "dropout": 0.1,
+        "seed": 42,
+        "smoke_test": false
+    },
+    "total_parameters": 66392102,
+    "trainable_parameters": 66392102,
+    "training_records": 19419,
+    "validation_records": 2427,
+    "testing_records": 2428,
+    "training_seconds": 169.52323936700031,
+    "best_epoch": 3,
+    "best_validation_intent_macro_f1": 0.997892896993765,
+    "weight_decay": 0.01,
+    "warmup_steps": 364,
+    "category_loss_weight": 0.5,
+    "intent_loss_weight": 0.5,
+    "test_loss": 0.004016626903195014,
+    "category": {
+        "test": {
+            "accuracy": 1.0,
+            "macro_precision": 1.0,
+            "macro_recall": 1.0,
+            "macro_f1": 1.0
+        }
+    },
+    "intent": {
+        "test": {
+            "accuracy": 0.999176276771005,
+            "macro_precision": 0.9991578141448942,
+            "macro_recall": 0.9987360970677451,
+            "macro_f1": 0.9989383802906735
+        }
+    }
+}
