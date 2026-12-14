@@ -1,5 +1,3 @@
-
-#!/bin/bash
 #SBATCH --job-name=distilbert_train
 #SBATCH --account=2026-fall-ds-677-ikoutis-sre25
 #SBATCH --partition=course_gpu
