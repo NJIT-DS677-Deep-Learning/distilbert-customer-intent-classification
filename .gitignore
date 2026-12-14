@@ -267,3 +267,5 @@ runs/
 !experiments/wulver/**/*.log
 !experiments/wulver/**/*.out
 !experiments/wulver/**/*.err
+# Packaged model release artifacts
+release/
