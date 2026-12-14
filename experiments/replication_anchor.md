@@ -1,65 +1,59 @@
-# Replication Anchor: DistilBERT Customer Intent Classification
+# Replication Anchor
 
-## Objective
+## 1. Objective
 
-The objective of this replication anchor is to establish a reference point for evaluating the performance of our dual-head DistilBERT model on the Bitext Customer Support Dataset.
+The objective of this replication anchor is to establish a reference performance level for DistilBERT on the Bitext Customer Support Dataset and compare it with our independently implemented dual-head classification model.
 
-## Academic Foundation
+## 2. Original Architecture Reference
 
-Sanh et al. (2019) introduced DistilBERT as a compressed version of BERT that uses knowledge distillation to reduce model size and computational requirements while retaining much of BERT's language understanding capability.
+Sanh, V., Debut, L., Chaumond, J., and Wolf, T. (2019). DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter.
 
-Our implementation extends the pretrained DistilBERT encoder by introducing two classification heads for simultaneous customer category and intent classification.
+Paper: https://arxiv.org/abs/1910.01108
 
-## External Reference Benchmark
+Our implementation extends the pretrained DistilBERT encoder by adding two classification heads for customer support category and intent prediction.
 
-A publicly available DistilBERT customer support intent classifier published by Kaave19 on Hugging Face uses the Bitext Customer Support Dataset for 27-class intent classification.
+## 3. External Performance Reference
 
-The model reports a test accuracy of 99.81% and a test macro F1-score of 99.81%.
+Model: Kaave19/distilbert-customer-support-intent
 
-## Experimental Configuration
+Source: https://huggingface.co/Kaave19/distilbert-customer-support-intent
 
-- Dataset: Bitext Customer Support LLM Chatbot Training Dataset
-- Original dataset size: 26,872 records
-- Cleaned dataset size: 24,274 records
-- Training records: 19,419
-- Validation records: 2,427
-- Testing records: 2,428
-- Category classes: 11
-- Intent classes: 27
-- Pretrained encoder: distilbert-base-uncased
-- Classification heads: 2
-- Epochs: 3
-- Batch size: 16
-- Learning rate: 2e-5
-- Maximum sequence length: 128
-- Random seed: 42
-- Optimizer: AdamW
-- Computing environment: NJIT Wulver HPC
-- SLURM job ID: 1778301
+The external model uses DistilBERT for 27 class customer support intent classification and identifies the Bitext Customer Support Dataset as its training dataset.
 
-## Results
+Its model card reports the following evaluation results:
 
-| Metric | External DistilBERT | Our Dual-Head DistilBERT |
+- Test accuracy: 99.81%
+- Test macro F1: 99.81%
+- Test weighted F1: 99.81%
+
+## 4. Independent Experimental Results
+
+Our implementation uses a shared DistilBERT encoder with separate category and intent classification heads.
+
+After preprocessing and duplicate removal, the dataset contained 24,274 customer messages. The dataset was divided into stratified training, validation, and test sets using random seed 42.
+
+Our model was trained for three epochs using Wulver's GPU computing resources. The best checkpoint was selected using validation intent macro F1.
+
+| Metric | External DistilBERT | Our Dual-head DistilBERT |
 |---|---:|---:|
-| Intent accuracy | 99.81% | 99.92% |
-| Intent macro F1 | 99.81% | 99.89% |
+| Intent classes | 27 | 27 |
+| Test accuracy | 99.81% | 99.92% |
+| Test macro F1 | 99.81% | 99.89% |
 
-Our model achieved an intent macro F1-score approximately 0.08 percentage points higher than the external reference.
+Our model achieved an approximately 0.08 percentage point higher intent macro F1 than the external reported result.
 
-## Discussion
+## 5. Interpretation and Limitations
 
-The results demonstrate that our dual-head implementation achieves performance consistent with another publicly available DistilBERT model trained on the same dataset. Additionally, our implementation performs category classification alongside intent classification.
+Our experimental results are consistent with the high classification performance reported by another DistilBERT implementation using the Bitext dataset.
 
-However, the external model card does not provide sufficient details about its preprocessing procedure, dataset splits, or training hyperparameters. Therefore, this comparison establishes a dataset-level performance reference rather than an exact experimental replication.
+However, the external model card does not provide sufficient information to establish identical preprocessing, dataset splits, hyperparameters, or training conditions. Its results are self reported and are not presented as a peer reviewed benchmark.
 
-The unusually high performance of both models may also reflect the structured and template-based nature of the Bitext dataset. Although identical customer messages were removed during preprocessing, similarities between training and testing messages may remain.
+Consequently, this comparison establishes a reference performance anchor rather than an exact reproduction of the external experiment. The numerical difference cannot establish that our architecture is superior under equivalent experimental conditions.
 
-The subsequent perturbation study will investigate whether model performance remains consistent when customer messages are paraphrased while preserving their original intent.
+The controlled comparison with our TF-IDF and logistic regression baseline remains the primary evaluation of our original research claim.
 
-## References
+## 6. Conclusion
 
-1. Sanh, V., Debut, L., Chaumond, J., & Wolf, T. (2019). DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter. https://arxiv.org/abs/1910.01108
+Our independent experiment establishes a test intent macro F1 of 99.89% for dual-head DistilBERT on our processed Bitext dataset and held-out test split.
 
-2. Kaave19. DistilBERT Customer Support Intent Classifier. Hugging Face. https://huggingface.co/Kaave19/distilbert-customer-support-intent
-
-3. Bitext. Bitext Customer Support LLM Chatbot Training Dataset. https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset
+The reference comparison suggests that near perfect performance on the original dataset is achievable with DistilBERT. Our perturbation experiment extends this evaluation by examining whether this performance is maintained when customer messages are paraphrased.
